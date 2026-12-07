@@ -6,72 +6,183 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Books by The Velvet Quill</title>
 <style>
+:root {
+  --burgundy: #451b2c;
+  --wine: #301321;
+  --gold: #c5a15b;
+  --cream: #f5ebdd;
+  --ivory: #fffaf2;
+  --ink: #392832;
+}
 * { box-sizing: border-box; }
 body {
   margin: 0;
   font-family: Georgia, serif;
-  background: #f8f2ed;
-  color: #382638;
-  text-align: center;
+  background: var(--cream);
+  color: var(--ink);
 }
 header {
-  background: #382638;
-  color: #f5dfc4;
-  padding: 35px 15px;
+  background: linear-gradient(145deg,#301321,#57253c);
+  color: var(--cream);
+  text-align: center;
+  padding: 42px 15px 35px;
+  border-bottom: 4px solid var(--gold);
 }
-header h1 { font-size: 30px; margin: 0; }
-header p { font-style: italic; }
-main { padding: 25px 16px; }
-h2 { color: #69435f; }
+.quill {
+  color: var(--gold);
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+header h1 {
+  font-size: clamp(28px,7vw,43px);
+  margin: 0;
+  letter-spacing: 1px;
+}
+header p {
+  color: #e6d2b0;
+  font-style: italic;
+  font-size: 17px;
+}
+nav {
+  background: var(--wine);
+  padding: 14px 8px;
+  text-align: center;
+}
+nav a {
+  color: var(--cream);
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px 17px;
+}
+.intro {
+  text-align: center;
+  padding: 15px 5px 30px;
+}
+.intro h2 {
+  color: var(--burgundy);
+  font-size: 29px;
+}
+.intro p {
+  line-height: 1.7;
+  font-size: 17px;
+}
+.gold-line {
+  width: 100px;
+  height: 2px;
+  background: var(--gold);
+  margin: 20px auto;
+}
+.section-title {
+  text-align: center;
+  color: var(--burgundy);
+  font-size: 25px;
+}
 .book {
-  max-width: 420px;
+  max-width: 480px;
   margin: 25px auto;
-  padding: 20px;
-  background: white;
-  border-radius: 14px;
-  box-shadow: 0 4px 15px #00000018;
+  padding: 27px 22px;
+  background: var(--ivory);
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  box-shadow: 0 7px 22px #30132118;
+  text-align: center;
 }
-.book img {
-  width: 100%;
-  border-radius: 8px;
+.book h3 {
+  color: var(--burgundy);
+  font-size: 25px;
 }
-.book h3 { color: #69435f; }
+.book p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+.book-symbol {
+  color: var(--gold);
+  font-size: 35px;
+}
 .button {
   display: block;
-  background: #69435f;
+  padding: 14px;
+  margin: 13px 0;
+  background: var(--burgundy);
   color: white;
   text-decoration: none;
-  padding: 14px;
-  margin: 12px 0;
-  border-radius: 8px;
+  border: 1px solid var(--gold);
+  border-radius: 3px;
+  font-size: 15px;
+  letter-spacing: 1px;
 }
-.button.secondary { background: #a47c53; }
+.button.secondary {
+  background: var(--gold);
+  color: var(--wine);
+}
+.button:hover {
+  opacity: .85;
+}
+.about {
+  text-align: center;
+  padding: 25px 12px;
+  line-height: 1.8;
+}
 footer {
-  padding: 25px;
-  background: #382638;
-  color: #f5dfc4;
+  background: var(--wine);
+  border-top: 4px solid var(--gold);
+  color: var(--cream);
+  text-align: center;
+  padding: 30px 15px;
+  line-height: 1.8;
 }
+footer span { color: var(--gold); }
 </style>
 </head>
 <body>
 
 <header>
+<div class="quill">✒</div>
 <h1>Books by The Velvet Quill</h1>
 <p>Where imagination finds its home.</p>
+<div class="gold-line"></div>
 </header>
 
-<main>
-<h2>Welcome, Book Lovers!</h2>
-<p>Discover stories, journals, coloring books and more.</p>
+<nav>
+<a href="#home">HOME</a>
+<a href="#books">BOOKS</a>
+<a href="#about">ABOUT</a>
+</nav>
+
+<main id="home">
+
+<section class="intro">
+<h2>Welcome to The Velvet Quill</h2>
+<div class="gold-line"></div>
+<p>
+A literary home for stories that captivate,
+journals that inspire, and creativity that
+knows no limits.
+</p>
+<p><i>Turn the page. Discover something wonderful.</i></p>
+</section>
+
+<section id="books">
+<h2 class="section-title">✦ The Book Collection ✦</h2>
 
 <div class="book">
-<h3>🐾 Colorful Canine Crew</h3>
-<p>A fun-filled coloring adventure featuring adorable dog breeds!</p>
+<div class="book-symbol">❦</div>
+<h3>Colorful Canine Crew</h3>
+<p>
+Bring your favorite furry friends to life
+with a fun-filled coloring adventure
+featuring adorable dog breeds!
+</p>
 
 <a class="button"
 href="https://raw.githubusercontent.com/spokentrukia/colorful-canine-crew/7386862ce62a264225f7a072269263502079f8fe/Colorful_Canine_Crew_under_25MB.pdf"
 target="_blank">
-READ BOOK
+READ THE BOOK
 </a>
 
 <a class="button secondary"
@@ -80,9 +191,24 @@ download>
 DOWNLOAD PDF
 </a>
 </div>
+</section>
+
+<section class="about" id="about">
+<h2>About The Velvet Quill</h2>
+<div class="gold-line"></div>
+<p>
+Created by author Shakia Tate, Books by The
+Velvet Quill celebrates imagination, storytelling,
+creativity, and the magic of the written word.
+</p>
+</section>
+
 </main>
 
 <footer>
+<div style="color:#c5a15b;font-size:27px">✒</div>
+<p><span>Books by The Velvet Quill</span></p>
+<p>Where imagination finds its home.</p>
 <p>© 2026 Books by The Velvet Quill</p>
 <p>Created by Shakia Tate</p>
 </footer>
